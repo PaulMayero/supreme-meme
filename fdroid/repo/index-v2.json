@@ -1,0 +1,29 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "two"
+    },
+    "description": {
+      "en-US": "three"
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "b15bce059e0d143e08f4a4d1ada4de9b99c3c04f568f4ba13d5eb72391cad45b",
+        "size": 982
+      }
+    },
+    "address": "https://raw.githubusercontent.com/PaulMayero/supreme-meme/master/fdroid/repo",
+    "mirrors": [
+      {
+        "isPrimary": true,
+        "url": "https://raw.githubusercontent.com/PaulMayero/supreme-meme/master/fdroid/repo"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/PaulMayero/supreme-meme/master/fdroid/repo/repo"
+      }
+    ],
+    "timestamp": 1798658111000
+  },
+  "packages": {}
+}

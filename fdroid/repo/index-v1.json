@@ -1,0 +1,19 @@
+{
+  "repo": {
+    "timestamp": 1798658111000,
+    "version": 20002,
+    "name": "two",
+    "icon": "icon.png",
+    "address": "https://raw.githubusercontent.com/PaulMayero/supreme-meme/master/fdroid/repo",
+    "description": "three",
+    "mirrors": [
+      "https://raw.githubusercontent.com/PaulMayero/supreme-meme/master/fdroid/repo/repo"
+    ]
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [],
+  "packages": {}
+}
